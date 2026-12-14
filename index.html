@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>מבצע סבתא 2</title>
+<meta name="description" content="סדנת עיסת נייר בהנחיית רבקה חיים · פרויקט למועדון המתחדש">
+<meta property="og:title" content="מבצע סבתא 2">
+<meta property="og:image" content="images/wall.jpg">
+<meta name="theme-color" content="#FBF6EC">
+<link rel="icon" href="images/logo.png">
+<link rel="apple-touch-icon" href="images/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700&family=Secular+One&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --green:#1E4D2B;
+    --green-soft:#2F6B3E;
+    --orange:#E8952F;
+    --cream:#FBF6EC;
+    --paper:#F3EADA;
+    --ink:#23302A;
+    --muted:#5C6B60;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    font-family:"Assistant",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;
+    background:var(--cream);color:var(--ink);
+    font-size:19px;line-height:1.75;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{display:block;max-width:100%;height:auto}
+  .wrap{max-width:680px;margin:0 auto;padding:0 22px}
+  h1,h2{font-family:"Secular One","Assistant",sans-serif;font-weight:400;color:var(--green);line-height:1.15}
+
+  /* ---------- hero ---------- */
+  .hero{text-align:center;padding:36px 22px 8px}
+  .logo{width:min(210px,54vw);margin:0 auto 18px}
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:12px;
+    color:var(--green-soft);font-weight:600;font-size:16px
+  }
+  .eyebrow::before,.eyebrow::after{content:"";width:26px;height:2px;background:var(--orange);border-radius:2px}
+  .hero h1{font-size:clamp(48px,13vw,86px);margin:4px 0 0}
+
+  /* ---------- framed photos ---------- */
+  .frame{
+    background:#fff;padding:8px;border-radius:14px;
+    box-shadow:0 1px 0 rgba(30,77,43,.06),0 16px 36px -20px rgba(30,77,43,.4);
+  }
+  .frame img{border-radius:8px;width:100%}
+  .feature{max-width:1000px;margin:26px auto 0;padding:0 14px}
+
+  /* ---------- text ---------- */
+  .text{padding-top:44px}
+  .text p+p{margin-top:14px}
+  .lead{font-size:clamp(21px,5vw,24px);line-height:1.6;color:var(--green);font-weight:600}
+
+  .quote{
+    margin-top:26px;padding:20px 22px;background:var(--paper);
+    border-radius:14px;border-inline-start:5px solid var(--orange);
+    font-size:clamp(19px,4.6vw,21px);line-height:1.6;color:var(--green);font-weight:600
+  }
+
+  .photos{max-width:1000px;margin:44px auto 0;padding:0 14px;display:grid;gap:14px}
+  .photos img{aspect-ratio:4/3;object-fit:cover}
+  @media (min-width:720px){.photos{grid-template-columns:1fr 1fr}}
+
+  .thanks{margin-top:26px;color:var(--muted)}
+
+  /* ---------- team ---------- */
+  .team{max-width:1000px;margin:48px auto 0;padding:0 14px}
+  .credits{padding-top:30px}
+  .credits h2{font-size:clamp(28px,7vw,36px);margin-bottom:12px}
+  .names{list-style:none;columns:2;column-gap:20px;font-size:19px;font-weight:600;line-height:2}
+  .names li{break-inside:avoid;display:flex;align-items:center;gap:9px}
+  .names li::before{content:"";width:9px;height:9px;border-radius:2px;background:var(--c);flex:none}
+  .names li:nth-child(5n+1){--c:#4FA3A5}
+  .names li:nth-child(5n+2){--c:#E58FA6}
+  .names li:nth-child(5n+3){--c:#E9C547}
+  .names li:nth-child(5n+4){--c:#9BC25B}
+  .names li:nth-child(5n+5){--c:var(--orange)}
+  @media (min-width:720px){.names{columns:3}}
+
+  /* ---------- footer ---------- */
+  footer{margin-top:64px;color:#fff;text-align:center}
+  footer .hill{display:block;width:100%;height:auto;margin-bottom:-1px}
+  footer .base{background:var(--green);padding:8px 22px calc(30px + env(safe-area-inset-bottom))}
+  footer .base strong{font-family:"Secular One",sans-serif;font-weight:400;font-size:22px;display:block}
+  footer .base span{opacity:.8;font-size:15px}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <img class="logo" src="images/logo.png" alt="אגודת מתיישבי ברור חיל" width="585" height="575">
+  <div class="eyebrow">למועדון המתחדש</div>
+  <h1>מבצע סבתא 2</h1>
+</header>
+
+<div class="feature">
+  <div class="frame">
+    <img src="images/wall.jpg" alt="קיר הפאבלה המוגמר במועדון" width="1600" height="900">
+  </div>
+</div>
+
+<main>
+  <div class="wrap text">
+    <p class="lead">אנחנו מקיימות כבר כמה שנים סדנת עיסת נייר בהנחיית רבקה חיים.</p>
+    <p>כל אחת יוצרת באופן עצמאי.</p>
+    <p>הפעם החלטנו שוב ליצור למען הקהילה ובחרנו בפרוייקט למועדון המתחדש.</p>
+  </div>
+
+  <div class="photos">
+    <div class="frame"><img src="images/process.jpg" alt="הבתים בתחילת העבודה, בסטודיו" loading="lazy" width="1600" height="1200"></div>
+    <div class="frame"><img src="images/carrying.jpg" alt="היוצרות מעבירות את הלוחות" loading="lazy" width="1600" height="1200"></div>
+  </div>
+
+  <div class="wrap text">
+    <p>בחרנו במוטיב הפאבלה הברזילאית, שמאופיינת בבתים צפופים, חלקם מצריפים או פחונים ולעיתים עם מחסור בתשתיות בסיסיות, אך תמיד ססגונית מאוד.</p>
+    <p>נמצאת לרוב על גבעות מסביב או בלב ערים גדולות בין שכונות מבוססות ויוקרתיות.</p>
+    <p class="quote">קסמה לנו גם העובדה שמתחת למועדון נמצא פאב הפאבלה כך שנוצר קו דמיוני מגשר בין המועדון למרכז בילוי אחר בסביבתו ואולי אף השלמה.</p>
+    <p class="thanks">זכינו לתמיכה מלאה של הנהלות האגודה והקיבוץ, תמיכתה של שגית טל מעצבת המועדון, ועזרתו של ציון ביטון בהתקנה.</p>
+  </div>
+
+  <div class="team">
+    <div class="frame"><img src="images/team.jpg" alt="הצוות היוצר ליד קיר המועדון" loading="lazy" width="1600" height="1200"></div>
+  </div>
+
+  <div class="wrap credits">
+    <h2>הצוות היוצר</h2>
+    <ul class="names">
+      <li>אודט גלבוצקי</li>
+      <li>אורלי בכר</li>
+      <li>בת שבע שר</li>
+      <li>ז'אנט פרנקל</li>
+      <li>חני שנער</li>
+      <li>טליה בר אור</li>
+      <li>יסמין טל</li>
+      <li>ליליאן בנאי</li>
+      <li>נורית בלקין</li>
+      <li>נעמי פוליטי</li>
+      <li>סנדרה מרון</li>
+      <li>ציפי פייג</li>
+      <li>שרה הראל</li>
+      <li>שריניה בן וייס</li>
+    </ul>
+  </div>
+</main>
+
+<footer>
+  <svg class="hill" viewBox="0 0 1200 170" preserveAspectRatio="none" aria-hidden="true">
+    <circle cx="930" cy="70" r="34" fill="#E8952F"/>
+    <g fill="#1E4D2B">
+      <path d="M180 118 l24-22 24 22 v24 h-48z"/>
+      <path d="M240 112 l30-28 30 28 v32 h-60z"/>
+      <path d="M312 122 l20-18 20 18 v20 h-40z"/>
+      <path d="M760 116 l28-26 28 26 v28 h-56z"/>
+      <path d="M826 124 l20-18 20 18 v20 h-40z"/>
+      <path d="M0 150 C 250 95, 450 95, 600 120 S 950 150, 1200 105 V170 H0z"/>
+    </g>
+    <g fill="#FBF6EC">
+      <rect x="198" y="124" width="12" height="18"/>
+      <rect x="262" y="120" width="16" height="24"/>
+      <rect x="782" y="122" width="12" height="22"/>
+    </g>
+  </svg>
+  <div class="base">
+    <strong>מבצע סבתא 2</strong>
+    <span>אגודת מתיישבי ברור חיל</span>
+  </div>
+</footer>
+
+</body>
+</html>
